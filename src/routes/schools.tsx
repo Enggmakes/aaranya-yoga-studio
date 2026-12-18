@@ -131,25 +131,55 @@ function SchoolsPage() {
       </PageHero>
 
       {/* The Problem We Solve */}
-      <section className="container-x py-14 sm:py-20">
+      <section className="container-x py-12 sm:py-16">
         <div className="rounded-3xl border border-[#B69A58]/40 bg-[#FFFDF9] p-8 sm:p-12 shadow-soft">
-          <div className="max-w-3xl">
-            <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#777B50]">
-              <Brain className="size-4 text-[#B69A58]" />
-              <span>The Student Challenge</span>
-            </span>
-            <h2 className="mt-3 font-['Cormorant_Garamond',Georgia,serif] text-3xl sm:text-4xl font-bold text-[#142F1C]">
-              The Crisis in Modern Classrooms: Screen Fatigue &amp; Exam Anxiety
-            </h2>
-            <p className="mt-4 text-base sm:text-lg leading-relaxed text-[#4E5C48]">
-              Today students face unprecedented academic pressure, constant smartphone stimulation,
-              and disrupted sleep cycles. The result is chronic pre-exam anxiety, memory blank-outs,
-              poor classroom attention, and rounded desk posture.
-            </p>
-            <p className="mt-3 text-base sm:text-lg leading-relaxed text-[#4E5C48]">
-              We bring proven, practical tools that students can use directly at their desks or
-              before entering the exam hall — restoring calm within 2 minutes.
-            </p>
+          <div className="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] items-center">
+            <div>
+              <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#777B50]">
+                <Brain className="size-4 text-[#B69A58]" />
+                <span>The Student Challenge</span>
+              </span>
+              <h2 className="mt-3 font-['Cormorant_Garamond',Georgia,serif] text-3xl sm:text-4xl font-bold text-[#142F1C]">
+                The Crisis in Modern Classrooms: Screen Fatigue &amp; Exam Anxiety
+              </h2>
+              <p className="mt-4 text-base leading-relaxed text-[#4E5C48]">
+                Today students face unprecedented academic pressure, constant smartphone stimulation,
+                and disrupted sleep cycles. The result is chronic pre-exam anxiety, memory blank-outs,
+                poor classroom attention, and rounded desk posture.
+              </p>
+              <p className="mt-3 text-base leading-relaxed text-[#4E5C48]">
+                We bring proven, practical tools that students can use directly at their desks or
+                before entering the exam hall — restoring calm within 2 minutes.
+              </p>
+            </div>
+
+            {/* Quick School Proof Pills */}
+            <div className="grid gap-3.5 rounded-2xl border border-[#B69A58]/30 bg-[#F5EBDD]/50 p-6">
+              <div className="flex items-center gap-3">
+                <CheckCircle2 className="size-5 text-[#285732] shrink-0" />
+                <span className="text-sm font-semibold text-[#142F1C]">
+                  Zero mats or school uniform changes required
+                </span>
+              </div>
+              <div className="flex items-center gap-3">
+                <CheckCircle2 className="size-5 text-[#285732] shrink-0" />
+                <span className="text-sm font-semibold text-[#142F1C]">
+                  Conducted directly in classrooms or assembly halls
+                </span>
+              </div>
+              <div className="flex items-center gap-3">
+                <CheckCircle2 className="size-5 text-[#285732] shrink-0" />
+                <span className="text-sm font-semibold text-[#142F1C]">
+                  Tailored for Std 6th–12th students &amp; staff rooms
+                </span>
+              </div>
+              <div className="flex items-center gap-3">
+                <CheckCircle2 className="size-5 text-[#285732] shrink-0" />
+                <span className="text-sm font-semibold text-[#142F1C]">
+                  Pre/post feedback, attendance &amp; student certificates
+                </span>
+              </div>
+            </div>
           </div>
         </div>
       </section>

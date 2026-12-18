@@ -3,7 +3,7 @@
 
 ## Main Navigation
 - [Home](https://irasyogahouse.vercel.app/): Overview of institutional wellness, dual booking demos, Problem -> Solution services, and client testimonials.
-- [For Schools](https://irasyogahouse.vercel.app/schools): Yoga for Exam Stress & Student Well-being (Exam Calm for Std 8th–12th, Daily Focus Batches, Teacher Recharge, Pre/Post reports, student certificates).
+- [For Schools](https://irasyogahouse.vercel.app/schools): Yoga for Exam Stress & Student Well-being (Exam Calm for Std 6th–12th, Daily Focus Batches, Teacher Recharge, Pre/Post reports, student certificates).
 - [For Corporates](https://irasyogahouse.vercel.app/corporate): Workplace wellness, De-Stress at Desk, Productivity & Better Sleep, and Leadership Focus. Multilingual in English, Hindi & Marathi.
 - [For Individuals](https://irasyogahouse.vercel.app/individuals): Personalized 1-on-1 yoga guidance, beginner foundations, and restorative breathwork shaped around individual biomechanics, goals, and schedules.
 - [Services Matrix](https://irasyogahouse.vercel.app/programs): 6 Problem -> Solution practices: Cyclic Meditation, Yoga Nidra, Tratak, Chair Yoga, Breathwork, and Surya Namaskar.

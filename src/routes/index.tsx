@@ -40,7 +40,7 @@ export const faqs = [
   },
   {
     q: "What documentation does the school or company receive?",
-    a: "Every institutional workshop includes a verified attendance roster, pre- and post-session wellness impact feedback forms, high-resolution photo/video media for annual reports, and printable digital (PNG/PDF) certificates of completion for participating students.",
+    a: "Every institutional workshop includes a verified attendance roster, pre- and post-session wellness impact feedback forms, high-resolution photo/video media for annual reports, and certificates of completion for participating students.",
   },
   {
     q: "What languages are the sessions conducted in?",
@@ -373,8 +373,8 @@ function Home() {
                 Certificates of Completion for Participating Students
               </h3>
               <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#4E5C48]">
-                We also provide personalized digital PNG &amp; print-ready Certificates of Completion
-                for all participating students with workshop details and verified Certificate IDs.
+                Every participating student receives an official Certificate of Completion
+                recognizing their participation in the workshop.
               </p>
               <Link
                 to="/schools"

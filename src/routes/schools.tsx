@@ -272,25 +272,10 @@ function SchoolsPage() {
                 Certificates of Completion for Participating Students
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-[#4E5C48]">
-                We can provide personalized, official{" "}
-                <strong className="font-semibold text-[#142F1C]">Certificates of Completion</strong>{" "}
-                for all participating students in high-resolution printable PDF/PNG format — ready for
-                school distribution, parent updates, and annual reports.
+                Every participating student receives an official{" "}
+                <strong className="font-semibold text-[#142F1C]">Certificate of Completion</strong>{" "}
+                recognizing their participation in the workshop.
               </p>
-              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-[#142F1C]">
-                <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="size-3.5 text-[#285732]" />
-                  Personalized Student Name &amp; Program
-                </span>
-                <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="size-3.5 text-[#285732]" />
-                  High-Res PNG &amp; Print-Ready
-                </span>
-                <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="size-3.5 text-[#285732]" />
-                  Verified Certificate ID
-                </span>
-              </div>
             </div>
 
             <div className="shrink-0">

@@ -285,7 +285,7 @@ export const schoolDeliverables = [
   },
   {
     title: "Certificates of Completion",
-    desc: "We provide personalized digital PNG & printable Certificates of Completion for every participating student.",
+    desc: "Official Certificates of Completion provided for participating students.",
   },
 ];
 

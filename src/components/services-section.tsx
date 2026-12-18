@@ -12,7 +12,6 @@ import {
   Users,
   Building,
   GraduationCap,
-  Sparkles,
   ArrowRight,
   Play,
   X,
@@ -71,7 +70,7 @@ function getServiceIcon(iconName: ServiceSolution["iconName"]) {
     case "suryanamaskar":
       return <Sun className="size-6 text-[#183820]" />;
     default:
-      return <Sparkles className="size-6 text-[#183820]" />;
+      return <FlaticonLotus className="size-6" color="#183820" aria-hidden="true" />;
   }
 }
 
@@ -120,7 +119,7 @@ export function ServicesSection() {
         <div className="mx-auto max-w-3xl text-center">
           {/* Seamless Typographic Eyebrow (No Clunky White Box) */}
           <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#777B50]">
-            <Sparkles className="size-3.5 text-[#B69A58] shrink-0" aria-hidden="true" />
+            <FlaticonLotus className="size-4 shrink-0" color="#B69A58" aria-hidden="true" />
             <span>Problem → Solution Architecture</span>
           </div>
 
@@ -291,7 +290,7 @@ export function ServicesSection() {
                     : "text-[#4E5C48] hover:text-[#142F1C] hover:bg-[#B69A58]/15"
                 )}
               >
-                <Sparkles className="size-3.5 text-[#B69A58]" />
+                <FlaticonLotus className="size-4 shrink-0" color="#B69A58" aria-hidden="true" />
                 <span>Benefits &amp; Setup</span>
               </button>
             </div>

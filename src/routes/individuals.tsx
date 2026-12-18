@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import {
   User,
-  Sparkles,
   ArrowRight,
   CheckCircle2,
   Clock,

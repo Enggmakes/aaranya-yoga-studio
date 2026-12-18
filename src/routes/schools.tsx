@@ -1,7 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import {
   GraduationCap,
-  Sparkles,
   ArrowRight,
   CheckCircle2,
   Clock,

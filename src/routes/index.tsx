@@ -6,11 +6,11 @@ import {
   User,
   Eye,
   CheckCircle2,
-  Sparkles,
   ShieldCheck,
   FileCheck2,
   Languages,
 } from "lucide-react";
+import { FlaticonLotus } from "@/components/footer/lotus-art";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/layout";
 import { useBooking } from "@/components/booking";
@@ -124,7 +124,7 @@ function Home() {
           <div className="fade-up order-1">
             {/* Seamless Typographic Eyebrow (No Clunky White Box) */}
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#777B50]">
-              <Sparkles className="size-3.5 text-[#B69A58] shrink-0" aria-hidden="true" />
+              <FlaticonLotus className="size-4 shrink-0" color="#B69A58" aria-hidden="true" />
               <span>Science-Based Institutional Wellness</span>
             </div>
 

@@ -1,6 +1,7 @@
 import { useEffect, useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, Mail, MapPin, Phone, Sparkles } from "lucide-react";
+import { ArrowRight, Mail, MapPin, Phone } from "lucide-react";
+import { FlaticonLotus } from "@/components/footer/lotus-art";
 import { Button } from "@/components/ui/button";
 import { useBooking } from "@/components/booking";
 import { studio } from "@/data/site";
@@ -253,7 +254,7 @@ export function PageHero({
             {/* Text & CTAs: Always First in DOM and Mobile Flow */}
             <div className="fade-up order-1">
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#777B50]">
-                <Sparkles className="size-3.5 text-[#B69A58] shrink-0" aria-hidden="true" />
+                <FlaticonLotus className="size-4 shrink-0" color="#B69A58" aria-hidden="true" />
                 <span>{eyebrow}</span>
               </div>
 
@@ -308,7 +309,7 @@ export function PageHero({
         ) : (
           <div className="max-w-3xl">
             <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#777B50]">
-              <Sparkles className="size-3.5 text-[#B69A58] shrink-0" aria-hidden="true" />
+              <FlaticonLotus className="size-4 shrink-0" color="#B69A58" aria-hidden="true" />
               <span>{eyebrow}</span>
             </div>
 

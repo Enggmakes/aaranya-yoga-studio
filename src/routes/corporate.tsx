@@ -2,7 +2,6 @@ import { createFileRoute } from "@tanstack/react-router";
 import {
   Building,
   Clock,
-  Sparkles,
   ArrowRight,
   CheckCircle2,
   ShieldCheck,

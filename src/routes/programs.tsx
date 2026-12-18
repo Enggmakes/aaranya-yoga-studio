@@ -1,6 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
-import { Check, Sparkles, ArrowRight } from "lucide-react";
+import { Check, ArrowRight } from "lucide-react";
+import { FlaticonLotus } from "@/components/footer/lotus-art";
 import { Button } from "@/components/ui/button";
 import {
   Dialog,
@@ -217,7 +218,7 @@ function Programs() {
                 <div className="flex items-center justify-between">
                   <span className="eyebrow">{active.level}</span>
                   <span className="inline-flex items-center gap-1 text-xs text-olive font-medium">
-                    <Sparkles className="size-3.5" /> On-site & Online
+                    <FlaticonLotus className="size-4 shrink-0" color="currentColor" aria-hidden="true" /> On-site & Online
                   </span>
                 </div>
                 <DialogTitle className="font-serif text-3xl font-medium text-primary mt-1">

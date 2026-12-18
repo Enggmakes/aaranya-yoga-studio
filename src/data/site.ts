@@ -284,8 +284,8 @@ export const schoolDeliverables = [
     desc: "High-resolution photos and video clips for your school's annual report, prospectus, and social media.",
   },
   {
-    title: "Certificates of Participation",
-    desc: "Branded physical/digital certificates celebrating students' dedication to wellness.",
+    title: "Certificates of Completion",
+    desc: "We provide personalized digital PNG & printable Certificates of Completion for every participating student.",
   },
 ];
 

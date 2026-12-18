@@ -17,6 +17,8 @@ import {
 import { Button } from "@/components/ui/button";
 import { PageHero } from "@/components/layout";
 import { useBooking } from "@/components/booking";
+import { CertificateMockup } from "@/components/certificate-mockup";
+import { FlaticonLotus } from "@/components/footer/lotus-art";
 import { schoolPrograms, schoolDeliverables } from "@/data/site";
 import campus from "@/assets/campus.jpg";
 import schoolsHero from "@/assets/schools-hero.jpg";
@@ -120,6 +122,10 @@ function SchoolsPage() {
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="size-3.5 text-[#285732]" />
             Std 6th to 12th &amp; Staff
+          </span>
+          <span className="flex items-center gap-1.5">
+            <CheckCircle2 className="size-3.5 text-[#285732]" />
+            Student Certificates Included
           </span>
         </div>
       </PageHero>
@@ -252,6 +258,45 @@ function SchoolsPage() {
               <p className="mt-2 text-xs leading-relaxed text-[#4E5C48]">{item.desc}</p>
             </div>
           ))}
+        </div>
+
+        {/* Certificate of Completion Small Mockup Showcase */}
+        <div className="mt-10 rounded-3xl border border-[#B69A58]/40 bg-gradient-to-br from-[#FFFDF9] via-[#FAF8F5] to-[#F5EBDD]/70 p-6 sm:p-10 shadow-xs">
+          <div className="flex flex-col md:flex-row items-center justify-between gap-8">
+            <div className="max-w-xl">
+              <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-[#777B50]">
+                <FlaticonLotus className="size-4 shrink-0" color="#B69A58" aria-hidden="true" />
+                <span>Student Recognition Included</span>
+              </span>
+              <h3 className="mt-2 font-['Cormorant_Garamond',Georgia,serif] text-2xl sm:text-3xl font-bold text-[#142F1C]">
+                Certificates of Completion for Participating Students
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-[#4E5C48]">
+                We can provide personalized, official{" "}
+                <strong className="font-semibold text-[#142F1C]">Certificates of Completion</strong>{" "}
+                for all participating students in high-resolution printable PDF/PNG format — ready for
+                school distribution, parent updates, and annual reports.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-xs font-medium text-[#142F1C]">
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle2 className="size-3.5 text-[#285732]" />
+                  Personalized Student Name &amp; Program
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle2 className="size-3.5 text-[#285732]" />
+                  High-Res PNG &amp; Print-Ready
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle2 className="size-3.5 text-[#285732]" />
+                  Verified Certificate ID
+                </span>
+              </div>
+            </div>
+
+            <div className="shrink-0">
+              <CertificateMockup />
+            </div>
+          </div>
         </div>
       </section>
 

@@ -9,8 +9,10 @@ import {
   ShieldCheck,
   FileCheck2,
   Languages,
+  Award,
 } from "lucide-react";
 import { FlaticonLotus } from "@/components/footer/lotus-art";
+import { CertificateMockup } from "@/components/certificate-mockup";
 import { Button } from "@/components/ui/button";
 import { SectionHeading } from "@/components/layout";
 import { useBooking } from "@/components/booking";
@@ -38,7 +40,7 @@ export const faqs = [
   },
   {
     q: "What documentation does the school or company receive?",
-    a: "Every institutional workshop includes a verified attendance roster, pre- and post-session wellness impact feedback forms, high-resolution photo/video media for annual reports, and certificates of completion for participating students.",
+    a: "Every institutional workshop includes a verified attendance roster, pre- and post-session wellness impact feedback forms, high-resolution photo/video media for annual reports, and printable digital (PNG/PDF) certificates of completion for participating students.",
   },
   {
     q: "What languages are the sessions conducted in?",
@@ -174,7 +176,7 @@ function Home() {
               </div>
               <div className="flex items-center gap-2 text-xs font-medium text-[#142F1C]">
                 <FileCheck2 className="size-4 text-[#285732] shrink-0" />
-                <span>Pre/post reports</span>
+                <span>Reports &amp; Certificates</span>
               </div>
               <div className="flex items-center gap-2 text-xs font-medium text-[#142F1C]">
                 <ShieldCheck className="size-4 text-[#285732] shrink-0" />
@@ -252,7 +254,7 @@ function Home() {
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#4E5C48]">
                   Overcome exam stress, sleep issues, and phone addiction for Std 6th to 12th.
-                  Includes teacher recharge chair yoga.
+                  Includes teacher recharge chair yoga &amp; student certificates of completion.
                 </p>
               </div>
               <div className="mt-6 flex items-center gap-1.5 text-xs font-semibold text-[#183820]">
@@ -358,6 +360,33 @@ function Home() {
                 </AccordionItem>
               ))}
             </Accordion>
+          </div>
+
+          {/* Student Certificate of Completion Small Mockup Strip */}
+          <div className="mt-6 rounded-3xl border border-[#B69A58]/40 bg-[#FFFDF9] p-6 sm:p-8 shadow-xs flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div className="max-w-lg text-center sm:text-left">
+              <span className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-wider text-[#777B50]">
+                <Award className="size-3.5 text-[#B69A58]" aria-hidden="true" />
+                <span>School Workshop Deliverable</span>
+              </span>
+              <h3 className="mt-1.5 font-['Cormorant_Garamond',Georgia,serif] text-2xl font-bold text-[#142F1C]">
+                Certificates of Completion for Participating Students
+              </h3>
+              <p className="mt-2 text-xs sm:text-sm leading-relaxed text-[#4E5C48]">
+                We also provide personalized digital PNG &amp; print-ready Certificates of Completion
+                for all participating students with workshop details and verified Certificate IDs.
+              </p>
+              <Link
+                to="/schools"
+                className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-[#183820] hover:underline"
+              >
+                <span>See all school deliverables</span>
+                <ArrowRight className="size-3.5" />
+              </Link>
+            </div>
+            <div className="shrink-0">
+              <CertificateMockup compact />
+            </div>
           </div>
         </div>
       </section>

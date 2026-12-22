@@ -57,7 +57,7 @@ export const Route = createFileRoute("/contact")({
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify(contactSchema),
+        children: JSON.stringify(contactSchema).replace(/</g, "\\u003c"),
       },
     ],
   }),

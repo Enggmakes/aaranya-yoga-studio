@@ -36,7 +36,7 @@ const BookingCtx = createContext<Ctx>({ openBooking: () => {} });
 export const useBooking = () => useContext(BookingCtx);
 
 export const fieldClass =
-  "w-full rounded-xl border border-input bg-card px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/70 transition-[border-color,box-shadow] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/25";
+  "w-full rounded-xl border border-input bg-card px-4 py-3 text-sm text-foreground placeholder:text-muted-foreground/85 transition-[border-color,box-shadow] duration-150 ease-[cubic-bezier(0.23,1,0.32,1)] focus:border-primary focus:outline-none focus:ring-2 focus:ring-ring/25";
 
 export function EnquiryForm({
   defaultProgram = "",
@@ -94,8 +94,9 @@ export function EnquiryForm({
 
     // 2. Dispatch email notification in background via Web3Forms
     try {
+      let response: Response;
       if (studio.web3FormsAccessKey) {
-        await fetch("https://api.web3forms.com/submit", {
+        response = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -112,7 +113,7 @@ export function EnquiryForm({
           }),
         });
       } else {
-        await fetch(`https://formsubmit.co/ajax/${studio.email}`, {
+        response = await fetch(`https://formsubmit.co/ajax/${studio.email}`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -127,6 +128,9 @@ export function EnquiryForm({
             _subject: `New Yoga Class Enquiry — ${parsed.data.name} (${programTitle})`,
           }),
         });
+      }
+      if (!response.ok) {
+        console.warn("Email dispatch returned status:", response.status);
       }
     } catch (err) {
       console.warn("Email dispatch note:", err);
@@ -199,10 +203,11 @@ export function EnquiryForm({
             id="name"
             name="name"
             autoComplete="name"
+            maxLength={100}
             placeholder="e.g. Maya Sharma"
             className={fieldClass}
-            aria-invalid={!!errors.name}
-            aria-describedby={errors.name ? "name-err" : undefined}
+            aria-invalid={!!errors["name"]}
+            aria-describedby={errors["name"] ? "name-err" : undefined}
           />
           {err("name")}
         </div>
@@ -218,10 +223,11 @@ export function EnquiryForm({
             name="email"
             type="email"
             autoComplete="email"
+            maxLength={255}
             placeholder="you@domain.com"
             className={fieldClass}
-            aria-invalid={!!errors.email}
-            aria-describedby={errors.email ? "email-err" : undefined}
+            aria-invalid={!!errors["email"]}
+            aria-describedby={errors["email"] ? "email-err" : undefined}
           />
           {err("email")}
         </div>
@@ -237,9 +243,11 @@ export function EnquiryForm({
             name="phone"
             type="tel"
             autoComplete="tel"
+            maxLength={30}
             placeholder="+91 98765 43210"
             className={fieldClass}
-            aria-invalid={!!errors.phone}
+            aria-invalid={!!errors["phone"]}
+            aria-describedby={errors["phone"] ? "phone-err" : undefined}
           />
           {err("phone")}
         </div>
@@ -255,7 +263,8 @@ export function EnquiryForm({
             name="program"
             defaultValue={defaultProgram}
             className={fieldClass}
-            aria-invalid={!!errors.program}
+            aria-invalid={!!errors["program"]}
+            aria-describedby={errors["program"] ? "program-err" : undefined}
           >
             <option value="">Choose a program or service</option>
             <optgroup label="Institutional & Corporate Demos">
@@ -296,6 +305,8 @@ export function EnquiryForm({
           maxLength={1000}
           className={fieldClass}
           placeholder="Preferred days, physical background, or questions for our guides…"
+          aria-invalid={!!errors["message"]}
+          aria-describedby={errors["message"] ? "message-err" : undefined}
         />
         {err("message")}
       </div>

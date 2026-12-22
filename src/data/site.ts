@@ -29,8 +29,8 @@ export const studio = {
   mapEmbedUrl:
     "https://maps.google.com/maps?q=Pune%2C%20Maharashtra&t=&z=12&ie=UTF8&iwloc=&output=embed",
   web3FormsAccessKey:
-    (typeof import.meta !== "undefined" && import.meta.env?.VITE_WEB3FORMS_ACCESS_KEY) ||
-    (typeof process !== "undefined" && process.env?.VITE_WEB3FORMS_ACCESS_KEY) ||
+    (typeof import.meta !== "undefined" && import.meta.env?.["VITE_WEB3FORMS_ACCESS_KEY"]) ||
+    (typeof process !== "undefined" && process.env?.["VITE_WEB3FORMS_ACCESS_KEY"]) ||
     "",
 };
 

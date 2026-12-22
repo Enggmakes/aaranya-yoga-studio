@@ -216,12 +216,12 @@ export function IndividualsPage() {
       </section>
 
       {/* Individual Programs Section */}
-      <section id="programs" className="container-x py-14 sm:py-20 md:py-24">
+      <section id="programs" className="container-x scroll-mt-24 py-14 sm:py-20 md:py-24">
         <div className="max-w-2xl">
           <SectionHeading
             eyebrow="Curated Pathways"
             title="Individual programs built around your body and schedule"
-            description="Whether you are completely new to yoga, recovering from chronic postural strain, or looking for dedicated 1-on-1 biomechanical coaching."
+            intro="Whether you are completely new to yoga, recovering from chronic postural strain, or looking for dedicated 1-on-1 biomechanical coaching."
           />
         </div>
 

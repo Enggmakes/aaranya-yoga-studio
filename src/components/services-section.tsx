@@ -81,7 +81,7 @@ export function ServicesSection() {
   const { openBooking } = useBooking();
 
   return (
-    <section id="services" className="relative py-24 sm:py-32 bg-[#FAF8F5] overflow-hidden isolate border-y border-[#B69A58]/20">
+    <section id="services" className="relative scroll-mt-24 py-24 sm:py-32 bg-[#FAF8F5] overflow-hidden isolate border-y border-[#B69A58]/20">
       {/* 1. Warm organic background glows */}
       <div
         className="pointer-events-none absolute -top-40 right-0 -z-10 size-[36rem] rounded-full bg-[radial-gradient(circle_at_center,rgba(182,154,88,0.14)_0%,transparent_70%)] blur-3xl"
@@ -316,6 +316,7 @@ export function ServicesSection() {
                           src={`${selectedService.videoSource}?autoplay=1&mute=0&controls=1&rel=0`}
                           title={selectedService.videoTitle || selectedService.name}
                           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                          referrerPolicy="strict-origin-when-cross-origin"
                           allowFullScreen
                           className="h-full w-full rounded-2xl border-0"
                         />

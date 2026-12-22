@@ -71,7 +71,7 @@ export const Route = createFileRoute("/testimonials")({
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify(reviewsSchema),
+        children: JSON.stringify(reviewsSchema).replace(/</g, "\\u003c"),
       },
     ],
   }),

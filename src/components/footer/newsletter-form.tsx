@@ -23,8 +23,9 @@ export function NewsletterForm() {
     setMessage("");
 
     try {
+      let response: Response;
       if (studio.web3FormsAccessKey) {
-        await fetch("https://api.web3forms.com/submit", {
+        response = await fetch("https://api.web3forms.com/submit", {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -40,7 +41,7 @@ export function NewsletterForm() {
           }),
         });
       } else {
-        await fetch(`https://formsubmit.co/ajax/${studio.email}`, {
+        response = await fetch(`https://formsubmit.co/ajax/${studio.email}`, {
           method: "POST",
           headers: {
             "Content-Type": "application/json",
@@ -52,6 +53,9 @@ export function NewsletterForm() {
             Message: `A new practitioner has subscribed to the IRA's Yoga House newsletter: ${cleanEmail}`,
           }),
         });
+      }
+      if (!response.ok) {
+        throw new Error(`Newsletter dispatch failed with status ${response.status}`);
       }
       setStatus("success");
       setMessage("Thank you for joining our circle. May your practice flourish.");
@@ -85,6 +89,8 @@ export function NewsletterForm() {
           {/* Email Input */}
           <input
             type="email"
+            autoComplete="email"
+            maxLength={254}
             value={email}
             onChange={(e) => {
               setEmail(e.target.value);
@@ -92,7 +98,7 @@ export function NewsletterForm() {
             }}
             placeholder="Enter your email"
             aria-label="Email address for newsletter"
-            className="w-full bg-transparent px-3 py-2 text-sm text-[#142F1C] placeholder:text-[#889481] focus:outline-none"
+            className="w-full bg-transparent px-3 py-2 text-sm text-[#142F1C] placeholder:text-[#667560] focus:outline-none"
             disabled={status === "loading" || status === "success"}
           />
 

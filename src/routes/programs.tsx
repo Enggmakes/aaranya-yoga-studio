@@ -74,7 +74,7 @@ export const Route = createFileRoute("/programs")({
     scripts: [
       {
         type: "application/ld+json",
-        children: JSON.stringify(programsSchema),
+        children: JSON.stringify(programsSchema).replace(/</g, "\\u003c"),
       },
     ],
   }),

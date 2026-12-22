@@ -185,7 +185,7 @@ function SchoolsPage() {
       </section>
 
       {/* Our 3 School Programs */}
-      <section className="bg-[#F5EBDD]/60 py-16 sm:py-24 border-y border-[#B69A58]/30">
+      <section id="curriculum" className="scroll-mt-24 bg-[#F5EBDD]/60 py-16 sm:py-24 border-y border-[#B69A58]/30">
         <div className="container-x">
           <div className="text-center max-w-2xl mx-auto mb-14">
             <span className="text-xs font-bold uppercase tracking-widest text-[#777B50]">

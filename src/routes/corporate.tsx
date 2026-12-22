@@ -208,7 +208,7 @@ function CorporatePage() {
       </section>
 
       {/* Commercial Packages */}
-      <section className="container-x py-16 sm:py-24">
+      <section id="packages" className="container-x scroll-mt-24 py-16 sm:py-24">
         <div className="text-center max-w-2xl mx-auto mb-14">
           <span className="text-xs font-bold uppercase tracking-widest text-[#777B50]">
             Flexible Engagement Models

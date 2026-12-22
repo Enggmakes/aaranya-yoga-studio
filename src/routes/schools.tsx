@@ -26,7 +26,7 @@ import schoolsHero from "@/assets/schools-hero.jpg";
 const occasions = [
   {
     title: "Pre-Exam Week & Prelims",
-    desc: "Immediate relief for Std 6th–12th to prevent blank-outs and calm test panic.",
+    desc: "Immediate relief for Std 2nd–12th to prevent blank-outs and calm test panic.",
   },
   {
     title: "International Yoga Day (June 21)",
@@ -51,7 +51,7 @@ export const Route = createFileRoute("/schools")({
       {
         name: "description",
         content:
-          "Helping schools reduce exam anxiety, mobile distraction, and sleep issues through simple science-based yoga, breathwork, and Tratak. Std 6th to 12th & teachers.",
+          "Helping schools reduce exam anxiety, mobile distraction, and sleep issues through simple science-based yoga, breathwork, and Tratak. Std 2nd to 12th & teachers.",
       },
       {
         name: "keywords",
@@ -84,7 +84,7 @@ function SchoolsPage() {
       <PageHero
         eyebrow="For Schools & Colleges"
         title="Yoga for Exam Stress & Student Well-being"
-        intro="Simple, science-based yoga, breathwork, and Tratak designed for Std 6th to 12th students and faculty. Zero mats, zero confusing jargon — just practical calm that improves academic performance."
+        intro="Simple, science-based yoga, breathwork, and Tratak designed for Std 2nd to 12th students and faculty. Zero mats, zero confusing jargon — just practical calm that improves academic performance."
         image={schoolsHero}
         imageAlt="Indian high school and college students practicing calming breathwork and focus in a classroom"
         quote="Measured calm before prelims, board exams, and daily study."
@@ -121,7 +121,7 @@ function SchoolsPage() {
           </span>
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="size-3.5 text-[#285732]" />
-            Std 6th to 12th &amp; Staff
+            Std 2nd to 12th &amp; Staff
           </span>
           <span className="flex items-center gap-1.5">
             <CheckCircle2 className="size-3.5 text-[#285732]" />
@@ -170,7 +170,7 @@ function SchoolsPage() {
               <div className="flex items-center gap-3">
                 <CheckCircle2 className="size-5 text-[#285732] shrink-0" />
                 <span className="text-sm font-semibold text-[#142F1C]">
-                  Tailored for Std 6th–12th students &amp; staff rooms
+                  Tailored for Std 2nd–12th students &amp; staff rooms
                 </span>
               </div>
               <div className="flex items-center gap-3">

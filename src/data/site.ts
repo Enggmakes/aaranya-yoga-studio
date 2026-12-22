@@ -94,7 +94,7 @@ export const serviceSolutions: ServiceSolution[] = [
       "Combines slow mindful movement with sensory stillness",
       "Alternates standing postures with deep restorative relaxation on the mat",
     ],
-    whoCanJoin: "Students Std 6th+, corporate executives, educators, anyone battling restless anxiety.",
+    whoCanJoin: "Students Std 2nd+, corporate executives, educators, anyone battling restless anxiety.",
     setupNeeded: "Yoga mats required. Quiet hall, studio, or open conference space with mats.",
     matRequirement: "Yoga Mat Needed",
     iconName: "cyclic",
@@ -117,7 +117,7 @@ export const serviceSolutions: ServiceSolution[] = [
       "Reduces cortisol and activates parasympathetic recovery",
       "Proven to enhance information consolidation and memory retention before tests",
     ],
-    whoCanJoin: "All age groups (Std 6th to senior executives). Zero flexibility needed.",
+    whoCanJoin: "All age groups (Std 2nd to senior executives). Zero flexibility needed.",
     setupNeeded: "Quiet room, yoga mats with blankets, or comfortable reclining chairs.",
     matRequirement: "Mats or Chairs",
     iconName: "yoganidra",
@@ -133,14 +133,14 @@ export const serviceSolutions: ServiceSolution[] = [
     duration: "15–20 MIN",
     whatItIs:
       "Traditional concentrated gazing meditation. Jyoti Tratak uses a steady ghee candle flame; Bindu Tratak uses a calibrated focal dot to train wandering attention into unwavering, one-pointed focus.",
-    targetAudience: "Students Std 6th+, software engineers, IT professionals, design teams",
+    targetAudience: "Students Std 2nd+, software engineers, IT professionals, design teams",
     outcome: "Sharper concentration, dramatically less digital distraction, and strengthened eye muscles.",
     benefits: [
       "Direct antidote to short-form reel distraction and scattered attention",
       "Relieves ciliary muscle spasm from 8+ hours on monitors",
       "Calms racing thoughts and improves sleep onset",
     ],
-    whoCanJoin: "Students Std 6th+ and working professionals. Highly recommended for exam batches & developers.",
+    whoCanJoin: "Students Std 2nd+ and working professionals. Highly recommended for exam batches & developers.",
     setupNeeded: "Dimly lit room; chairs or seated floor space. Candle stands or focal point cards provided.",
     matRequirement: "No Mat Required",
     iconName: "tratak",
@@ -224,7 +224,7 @@ export const schoolPrograms = [
     id: "exam-calm",
     name: "Exam Calm",
     duration: "60 MIN",
-    target: "Designed for Std 6th to 12th before Prelims & Final Exams",
+    target: "Designed for Std 2nd to 12th before Prelims & Final Exams",
     description:
       "A high-impact workshop combining anti-anxiety breathing, eye and brain coordination exercises for focus, and guided Yoga Nidra for deep restorative sleep.",
     problemSolved: "Pre-exam anxiety, memory blank-outs, sleep deprivation, and nervous restlessness.",
@@ -374,7 +374,7 @@ export const programs: Program[] = [
     name: "School & College Workshop (Exam Calm)",
     short: "On-campus yoga, exam anxiety reduction & focus workshops for students.",
     description:
-      "Designed for Std 6th to 12th. Simple, science-based yoga, breathwork, and Tratak to reduce exam panic and improve sleep and concentration.",
+      "Designed for Std 2nd to 12th. Simple, science-based yoga, breathwork, and Tratak to reduce exam panic and improve sleep and concentration.",
     benefits: [
       "Zero mats needed — practice in classrooms or assembly halls",
       "Pre/post student feedback & verified attendance reports",
@@ -408,7 +408,7 @@ export const programs: Program[] = [
       "Directly relieves monitor eye strain & headaches",
       "Calms racing thoughts for restorative deep sleep",
     ],
-    level: "Students Std 6th+ & Professionals",
+    level: "Students Std 2nd+ & Professionals",
     image: tratakHero,
   },
   {

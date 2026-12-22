@@ -253,7 +253,7 @@ function Home() {
                   Yoga for Schools &amp; Colleges
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#4E5C48]">
-                  Overcome exam stress, sleep issues, and phone addiction for Std 6th to 12th.
+                  Overcome exam stress, sleep issues, and phone addiction for Std 2nd to 12th.
                   Includes teacher recharge chair yoga &amp; student certificates of completion.
                 </p>
               </div>
